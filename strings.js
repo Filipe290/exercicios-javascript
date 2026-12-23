@@ -1,4 +1,4 @@
-//Objetivo exibir apenas o primeiro nome do produto mas ignorar o resto da string usando substring()
+//Objetivo exibir apenas o primeiro nome do produto mas ignorar o resto da string usando .substring()
 
 const nome = "Igor"
 const sobrenome = "Guimaraes"
